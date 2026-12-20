@@ -26,6 +26,7 @@
 | Proje | Rol & Kapsam | Özet | Teknolojiler |
 | :--- | :--- | :--- | :--- |
 | **VaxCore (NephroVax)** | Takım Kaptanı · İNÜFEST'26 Finalisti | Böbrek nakli adaylarının laboratuvar, poliklinik ve aşı kayıtlarını tek merkezde toplayan; AST/CDC rehberlerine göre güvenli uygulama penceresi hesaplayan klinik karar destek sistemi. | `React` `Vite` `.NET 8.0` `SQL Server` `JWT` |
+| [**Dr. Cebimde**](https://github.com/Muhammed4477/drCebimde) | Erken Tanı Tespit Uygulaması · Web PWA & Mobil | Uzm. Dr. Hamit Çelik iş birliğiyle geliştirilen; 328 şikâyet formu ve 2.294 klinik soruyla hızlı anamnez özeti çıkaran, acil (`F1`) belirtileri tespit edip doğru branşa yönlendiren yapay zekâ destekli erken tanı ve ön değerlendirme platformu. | `Web PWA` `React Native` `Expo` `JavaScript` `Netlify Functions` `OpenAI API` |
 | **Tarımsal Zararlı & Faydalı Canlı Tespiti** | Proje Yürütücüsü · TÜBİTAK 2209-A (2026/1) | Kayısı, elma ve domates üretimindeki 10 zararlı ve 5 faydalı böcek türünü 7.500+ görüntü üzerinde transfer öğrenme ve iki aşamalı ROI kırpmayla ayırt eden, TAGEM uyumlu mobil sistem. | `PyTorch` `YOLOv11s` `MobileNetV3` `Grad-CAM` `FastAPI` `Flutter` `ONNX/TFLite` |
 | [**MüşteriYorum**](https://github.com/Muhammed4477/musteri-yorum-platformu) ([Web](https://github.com/Muhammed4477/musteri-yorum-platformu-web)) | Bireysel Geliştirici | ~440.000 Türkçe müşteri yorumu üzerinde duygu ve 5 konu sınıflandırması (`%89,7 Accuracy`, `0,8965 F1`); Python FastAPI mikroservisiyle Node.js + PostgreSQL çok rollü web platformuna entegre. | `Node.js` `Express` `PostgreSQL` `FastAPI` `scikit-learn` `JWT` |
 | [**DijitalDenge**](https://github.com/Muhammed4477/dijitalYorgunluk-VeriMadenciligi) | Veri Madenciliği & Web | Gerçek anket verisi (`n = 481`) üzerinde sızıntısız XGBoost (`0,851 Test AUC`, `0,840 PR-AUC`), Exact TreeSHAP, K-Means, FP-Growth (197 kural), Ekran Süresi bağlantısı ve 7 günlük `.ics` detoks planlayıcı. | `Python` `XGBoost` `TreeSHAP` `scikit-learn` `Streamlit` `Plotly` |
@@ -41,7 +42,7 @@
 | **Programlama Dilleri** | `Python` · `C#` · `JavaScript` · `Dart` · `Kotlin` · `Swift` · `Java` · `C / C++` · `SQL` |
 | **Yapay Zekâ & Veri Bilimi** | `PyTorch` · `scikit-learn` · `XGBoost` · `YOLOv11` · `MobileNetV3` · `OpenCV` · `Türkçe NLP (TF-IDF, SMOTE)` · `Grad-CAM` · `ONNX` · `TFLite` |
 | **Web & Backend** | `.NET 8.0` · `Node.js` · `Express.js` · `FastAPI` · `React` · `Vite` · `Bootstrap 5` · `Streamlit` · `REST API` · `JWT` · `RBAC` |
-| **Mobil & Veritabanı** | `Flutter` · `Swift` · `Kotlin` · `PostgreSQL` · `Microsoft SQL Server` · `SQLite` · `Sequelize` |
+| **Mobil & Veritabanı** | `Flutter` · `React Native (Expo)` · `Swift` · `Kotlin` · `PostgreSQL` · `Microsoft SQL Server` · `SQLite` · `Sequelize` |
 | **Gömülü Sistemler & Araçlar** | `Arduino` · `Step Motor Kontrolü` · `Git` · `GitHub` · `Android Studio` · `VS Code` |
 
 ---
