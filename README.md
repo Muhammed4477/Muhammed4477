@@ -11,7 +11,7 @@
 
 ---
 
-### 01 // Hakkımda
+### 01 / Hakkımda
 
 İnönü Üniversitesi **Bilgisayar Mühendisliği 4. sınıf** öğrencisiyim. Full-stack web (`.NET 8.0`, `Node.js`, `React`), mobil uygulama (`Flutter`, `Swift`, `Kotlin`), uygulamalı yapay zekâ (Türkçe NLP, bilgisayarlı görü, veri madenciliği) ve `Arduino` tabanlı gömülü sistemler alanlarında uçtan uca projeler geliştiriyorum.
 
@@ -21,7 +21,7 @@
 
 ---
 
-### 02 // Seçilmiş Projeler
+### 02 / Seçilmiş Projeler
 
 | Proje | Rol & Kapsam | Özet | Teknolojiler |
 | :--- | :--- | :--- | :--- |
@@ -35,7 +35,7 @@
 
 ---
 
-### 03 // Teknik Yetkinlikler
+### 03 / Teknik Yetkinlikler
 
 | Alan | Teknolojiler |
 | :--- | :--- |
@@ -47,7 +47,7 @@
 
 ---
 
-### 04 // Deneyim, Liderlik & Başarılar
+### 04 / Deneyim, Liderlik & Başarılar
 
 - **İnönü Üniversitesi Siber Güvenlik Topluluğu — Ar-Ge Başkan Yardımcısı** *(2023 – 2026)*  
   Topluluk içi Ar-Ge çalışmalarının planlanması, teknik proje ekiplerinin koordinasyonu ve *CyberSecAcademy* (`Swift`, `Kotlin`) mobil proje yürütücülüğü.
