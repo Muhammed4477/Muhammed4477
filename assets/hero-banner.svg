@@ -1,0 +1,306 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 320" width="1100" height="320" role="img" aria-label="Muhammed Çelik — Computer Engineering Profile Banner">
+  <defs>
+    <!-- Deep obsidian midnight-teal canvas gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050C11"/>
+      <stop offset="55%" stop-color="#08151E"/>
+      <stop offset="100%" stop-color="#0A1E28"/>
+    </linearGradient>
+
+    <!-- Soft ambient cyan-teal aura behind simulation core -->
+    <radialGradient id="coreAura" cx="76%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#0EA5E9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#050C11" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Accent text & ring gradient -->
+    <linearGradient id="tealAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="55%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+
+    <!-- Radar sweep wedge gradient -->
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Engineering grid pattern -->
+    <pattern id="engGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#2DD4BF" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+
+    <!-- Soft glow filter for focal elements -->
+    <filter id="glowSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Clip rounded outer card -->
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1096" height="316" rx="18"/>
+    </clipPath>
+
+    <!-- Vertical fade mask for drifting telemetry stream -->
+    <linearGradient id="streamFadeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="white" stop-opacity="0"/>
+      <stop offset="18%" stop-color="white" stop-opacity="0.9"/>
+      <stop offset="82%" stop-color="white" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="streamMask">
+      <rect x="520" y="0" width="570" height="320" fill="url(#streamFadeGrad)"/>
+    </mask>
+  </defs>
+
+  <style>
+    .font-display {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    }
+    .font-mono {
+      font-family: ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+    }
+    .blink {
+      animation: cursorBlink 1.1s steps(2, start) infinite;
+    }
+    .pulse-dot {
+      animation: dotPulse 2.4s ease-in-out infinite;
+    }
+    .synapse-flow {
+      stroke-dasharray: 8 18;
+      animation: dashFlow 2.6s linear infinite;
+    }
+    .synapse-flow-rev {
+      stroke-dasharray: 6 20;
+      animation: dashFlowRev 3.2s linear infinite;
+    }
+    .wave-flow {
+      stroke-dasharray: 240;
+      stroke-dashoffset: 240;
+      animation: waveDraw 3.6s ease-in-out infinite;
+    }
+    .node-breathe {
+      animation: nodePulse 3s ease-in-out infinite;
+    }
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.08; }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes dashFlow {
+      from { stroke-dashoffset: 52; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes dashFlowRev {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: 52; }
+    }
+    @keyframes waveDraw {
+      0% { stroke-dashoffset: 240; opacity: 0.25; }
+      45% { stroke-dashoffset: 0; opacity: 1; }
+      85% { stroke-dashoffset: -120; opacity: 0.85; }
+      100% { stroke-dashoffset: -240; opacity: 0.25; }
+    }
+    @keyframes nodePulse {
+      0%, 100% { opacity: 0.95; }
+      50% { opacity: 0.45; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Canvas background + grid + aura -->
+    <rect x="0" y="0" width="1100" height="320" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="1100" height="320" fill="url(#engGrid)"/>
+    <rect x="0" y="0" width="1100" height="320" fill="url(#coreAura)"/>
+
+    <!-- Subtle drifting telemetry columns (real project signals, low visual noise) -->
+    <g mask="url(#streamMask)" class="font-mono" font-size="10" fill="#2DD4BF">
+      <g opacity="0.17">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="0 -160" dur="14s" repeatCount="indefinite"/>
+        <text x="556" y="34">XGBOOST :: AUC 0.851</text>
+        <text x="556" y="62">TREESHAP :: EXACT</text>
+        <text x="556" y="90">NLP :: 440K_REVIEWS</text>
+        <text x="556" y="118">F1_SCORE :: 0.8965</text>
+        <text x="556" y="146">YOLO_V11S :: CV_ROI</text>
+        <text x="556" y="174">DOTNET_8 :: RBAC_JWT</text>
+        <text x="556" y="202">XGBOOST :: AUC 0.851</text>
+        <text x="556" y="230">TREESHAP :: EXACT</text>
+        <text x="556" y="258">NLP :: 440K_REVIEWS</text>
+        <text x="556" y="286">F1_SCORE :: 0.8965</text>
+        <text x="556" y="314">YOLO_V11S :: CV_ROI</text>
+        <text x="556" y="342">DOTNET_8 :: RBAC_JWT</text>
+        <text x="556" y="370">FLUTTER :: ONNX_LITE</text>
+        <text x="556" y="398">ARDUINO :: 2AXIS_STEP</text>
+      </g>
+      <g opacity="0.14" fill="#38BDF8">
+        <animateTransform attributeName="transform" type="translate" from="0 -140" to="0 20" dur="18s" repeatCount="indefinite"/>
+        <text x="986" y="40">FASTAPI // OK</text>
+        <text x="986" y="72">POSTGRES // DB</text>
+        <text x="986" y="104">SWIFT // IOS</text>
+        <text x="986" y="136">KMEANS // K=3</text>
+        <text x="986" y="168">FPGROWTH // 197</text>
+        <text x="986" y="200">FASTAPI // OK</text>
+        <text x="986" y="232">POSTGRES // DB</text>
+        <text x="986" y="264">SWIFT // IOS</text>
+        <text x="986" y="296">KMEANS // K=3</text>
+        <text x="986" y="328">FPGROWTH // 197</text>
+        <text x="986" y="360">REACT // VITE</text>
+      </g>
+    </g>
+
+    <!-- ================================================================ -->
+    <!-- RIGHT SIMULATION CORE: Rotating Orbital Rings + Neural Mesh      -->
+    <!-- ================================================================ -->
+    <g transform="translate(840, 160)">
+      <!-- Static subtle guide rings -->
+      <circle cx="0" cy="0" r="134" fill="none" stroke="#1E3A4A" stroke-width="1"/>
+      <circle cx="0" cy="0" r="102" fill="none" stroke="#163240" stroke-width="1" stroke-dasharray="3 5"/>
+      <circle cx="0" cy="0" r="68" fill="none" stroke="#163240" stroke-width="1"/>
+
+      <!-- Radar scanning wedge -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="9s" repeatCount="indefinite"/>
+        <path d="M 0 0 L 0 -130 A 130 130 0 0 1 92 -92 Z" fill="url(#sweepGrad)"/>
+        <line x1="0" y1="0" x2="0" y2="-130" stroke="#2DD4BF" stroke-opacity="0.65" stroke-width="1.4"/>
+      </g>
+
+      <!-- Outer rotating precision segmented ring (clockwise) -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="30s" repeatCount="indefinite"/>
+        <circle cx="0" cy="0" r="126" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-opacity="0.72" stroke-dasharray="46 24 12 24 68 30"/>
+        <!-- 4 orbital satellite beacons -->
+        <circle cx="0" cy="-126" r="3.5" fill="#2DD4BF" filter="url(#glowSoft)"/>
+        <circle cx="126" cy="0" r="3" fill="#38BDF8"/>
+        <circle cx="0" cy="126" r="3.5" fill="#34D399" filter="url(#glowSoft)"/>
+        <circle cx="-126" cy="0" r="3" fill="#38BDF8"/>
+      </g>
+
+      <!-- Middle counter-rotating ring -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="20s" repeatCount="indefinite"/>
+        <circle cx="0" cy="0" r="98" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.68" stroke-dasharray="28 18 8 18"/>
+        <circle cx="69" cy="-69" r="3" fill="#38BDF8"/>
+        <circle cx="-69" cy="69" r="3" fill="#2DD4BF"/>
+      </g>
+
+      <!-- Inner rotating micro-ticks ring -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="14s" repeatCount="indefinite"/>
+        <circle cx="0" cy="0" r="68" fill="none" stroke="#2DD4BF" stroke-width="1.4" stroke-opacity="0.55" stroke-dasharray="4 10"/>
+      </g>
+
+      <!-- Neural Network Graph inside the simulation orb -->
+      <g stroke="#2DD4BF" stroke-opacity="0.28" stroke-width="1.1">
+        <!-- Input to center & hidden links -->
+        <line x1="-60" y1="-34" x2="-22" y2="-44"/>
+        <line x1="-60" y1="-34" x2="-22" y2="0"/>
+        <line x1="-60" y1="34" x2="-22" y2="0"/>
+        <line x1="-60" y1="34" x2="-22" y2="44"/>
+        <line x1="-22" y1="-44" x2="22" y2="-44"/>
+        <line x1="-22" y1="-44" x2="22" y2="0"/>
+        <line x1="-22" y1="0" x2="22" y2="-44"/>
+        <line x1="-22" y1="0" x2="22" y2="44"/>
+        <line x1="-22" y1="44" x2="22" y2="0"/>
+        <line x1="-22" y1="44" x2="22" y2="44"/>
+        <line x1="22" y1="-44" x2="60" y2="-34"/>
+        <line x1="22" y1="0" x2="60" y2="-34"/>
+        <line x1="22" y1="0" x2="60" y2="34"/>
+        <line x1="22" y1="44" x2="60" y2="34"/>
+      </g>
+
+      <!-- Animated glowing synaptic signal flows -->
+      <g fill="none" stroke-width="1.7" stroke-linecap="round">
+        <path d="M -60 -34 L -22 0 L 22 -44 L 60 -34" stroke="#2DD4BF" class="synapse-flow"/>
+        <path d="M -60 34 L -22 44 L 22 0 L 60 34" stroke="#38BDF8" class="synapse-flow-rev"/>
+        <path d="M -60 -34 L -22 -44 L 22 0 L 60 -34" stroke="#34D399" class="synapse-flow"/>
+      </g>
+
+      <!-- Neural nodes -->
+      <g class="node-breathe" filter="url(#glowSoft)">
+        <circle cx="-60" cy="-34" r="4" fill="#2DD4BF"/>
+        <circle cx="-60" cy="34" r="4" fill="#38BDF8"/>
+        <circle cx="-22" cy="-44" r="3.5" fill="#34D399"/>
+        <circle cx="-22" cy="44" r="3.5" fill="#2DD4BF"/>
+        <circle cx="22" cy="-44" r="3.5" fill="#38BDF8"/>
+        <circle cx="22" cy="44" r="3.5" fill="#34D399"/>
+        <circle cx="60" cy="-34" r="4" fill="#2DD4BF"/>
+        <circle cx="60" cy="34" r="4" fill="#38BDF8"/>
+      </g>
+
+      <!-- Central dark hexagonal core with crisp </> mark -->
+      <polygon points="0,-29 25,-14.5 25,14.5 0,29 -25,14.5 -25,-14.5" fill="#07131B" stroke="#2DD4BF" stroke-width="1.8"/>
+      <text x="0" y="6" text-anchor="middle" class="font-mono" font-size="16" font-weight="700" fill="#2DD4BF">&lt;/&gt;</text>
+
+      <!-- Subtle quadrant domain HUD pills around orb -->
+      <g class="font-mono" font-size="9" font-weight="700" letter-spacing="1.1">
+        <rect x="-42" y="-151" width="84" height="17" rx="8.5" fill="#06121A" stroke="#1B4652" stroke-width="1"/>
+        <text x="0" y="-139.5" text-anchor="middle" fill="#2DD4BF">APPLIED AI</text>
+
+        <rect x="-38" y="135" width="76" height="17" rx="8.5" fill="#06121A" stroke="#1B4652" stroke-width="1"/>
+        <text x="0" y="146.5" text-anchor="middle" fill="#38BDF8">EMBEDDED</text>
+
+        <rect x="-183" y="-8.5" width="42" height="17" rx="8.5" fill="#06121A" stroke="#1B4652" stroke-width="1"/>
+        <text x="-162" y="3" text-anchor="middle" fill="#CBD5E1">WEB</text>
+
+        <rect x="141" y="-8.5" width="56" height="17" rx="8.5" fill="#06121A" stroke="#1B4652" stroke-width="1"/>
+        <text x="169" y="3" text-anchor="middle" fill="#CBD5E1">MOBILE</text>
+      </g>
+    </g>
+
+    <!-- ================================================================ -->
+    <!-- LEFT EDITORIAL DEVELOPER IDENTITY                                -->
+    <!-- ================================================================ -->
+    <!-- Status eyebrow -->
+    <circle cx="58" cy="48" r="4.5" fill="#10B981" class="pulse-dot" filter="url(#glowSoft)"/>
+    <text x="72" y="52" class="font-mono" font-size="12.5" font-weight="700" letter-spacing="1.8" fill="#2DD4BF">
+      MUHAMMED4477 // DEVELOPER PROFILE
+    </text>
+
+    <!-- Name lockup -->
+    <text x="52" y="116" class="font-display" font-size="54" font-weight="800" letter-spacing="-1.2" fill="#F8FAFC">
+      MUHAMMED
+    </text>
+    <text x="52" y="174" class="font-display" font-size="54" font-weight="800" letter-spacing="-1.2" fill="url(#tealAccent)">
+      ÇELİK
+    </text>
+    <text x="206" y="174" class="font-mono blink" font-size="50" font-weight="700" fill="#38BDF8">_</text>
+
+    <!-- Role & clean stack -->
+    <text x="54" y="212" class="font-display" font-size="18.5" font-weight="600" fill="#E2E8F0">
+      Computer Engineering Student
+    </text>
+    <text x="54" y="236" class="font-mono" font-size="12.5" letter-spacing="1.4" fill="#7FA1B3">
+      FULL-STACK WEB · MOBILE · APPLIED AI · EMBEDDED
+    </text>
+
+    <!-- Subtle animated signal trace divider -->
+    <line x1="54" y1="262" x2="555" y2="262" stroke="#183240" stroke-width="1.2"/>
+    <path d="M 54 262 L 240 262 L 252 252 L 264 270 L 276 248 L 288 265 L 298 262 L 555 262"
+          fill="none" stroke="url(#tealAccent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="wave-flow"/>
+
+    <!-- Bottom metadata bar -->
+    <text x="54" y="289" class="font-mono" font-size="11.5" font-weight="600" letter-spacing="1.3" fill="#2DD4BF">
+      INONU UNIVERSITY // COMPUTER ENGINEERING
+    </text>
+    <text x="555" y="289" text-anchor="end" class="font-mono" font-size="11" letter-spacing="1" fill="#64748B">
+      MALATYA, TR
+    </text>
+
+    <!-- Precision corner ticks -->
+    <path d="M 16 28 L 16 16 L 28 16" fill="none" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1.5"/>
+    <path d="M 1084 28 L 1084 16 L 1072 16" fill="none" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1.5"/>
+    <path d="M 16 292 L 16 304 L 28 304" fill="none" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1.5"/>
+    <path d="M 1084 292 L 1084 304 L 1072 304" fill="none" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1.5"/>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="2" y="2" width="1096" height="316" rx="18" fill="none" stroke="#183644" stroke-width="1.5"/>
+</svg>
