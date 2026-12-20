@@ -3,15 +3,10 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/muhammed-%C3%A7elik-766915286">
-    <img src="https://img.shields.io/badge/LinkedIn-Muhammed%20%C3%87elik-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Muhammed4477">
-    <img src="https://img.shields.io/badge/GitHub-Muhammed4477-0B1418?style=flat-square&logo=github&logoColor=2DD4BF" alt="GitHub" />
-  </a>
-  <a href="mailto:c.muhammed4477@gmail.com">
-    <img src="https://img.shields.io/badge/Email-c.muhammed4477%40gmail.com-0E5A63?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://www.linkedin.com/in/muhammed-%C3%A7elik-766915286"><img src="https://img.shields.io/badge/LinkedIn-Muhammed%20%C3%87elik-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://github.com/Muhammed4477"><img src="https://img.shields.io/badge/GitHub-Muhammed4477-0B1418?style=flat-square&logo=github&logoColor=2DD4BF" alt="GitHub" /></a>&nbsp;
+  <a href="https://www.instagram.com/muhammet__clk"><img src="https://img.shields.io/badge/Instagram-muhammet____clk-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>&nbsp;
+  <a href="mailto:c.muhammed4477@gmail.com"><img src="https://img.shields.io/badge/Email-c.muhammed4477%40gmail.com-0E5A63?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -22,7 +17,7 @@
 
 - **Eğitim:** İnönü Üniversitesi · Bilgisayar Mühendisliği (2023 – 2027) · Malatya
 - **Araştırma & Yarışma:** İNÜFEST'26 Finalisti (*VaxCore* Takım Kaptanı) · TÜBİTAK 2209-A (2026/1) Proje Yürütücüsü
-- **Topluluk & Liderlik:** İnönü Üniversitesi Siber Güvenlik Topluluğu — Ar-Ge Başkanı (2023 – 2026)
+- **Topluluk & Liderlik:** İnönü Üniversitesi Siber Güvenlik Topluluğu — Ar-Ge Başkan Yardımcısı (2023 – 2026)
 
 ---
 
@@ -53,7 +48,7 @@
 
 ### 04 // Deneyim, Liderlik & Başarılar
 
-- **İnönü Üniversitesi Siber Güvenlik Topluluğu — Ar-Ge Başkanı** *(2023 – 2026)*  
+- **İnönü Üniversitesi Siber Güvenlik Topluluğu — Ar-Ge Başkan Yardımcısı** *(2023 – 2026)*  
   Topluluk içi Ar-Ge çalışmalarının planlanması, teknik proje ekiplerinin koordinasyonu ve *CyberSecAcademy* (`Swift`, `Kotlin`) mobil proje yürütücülüğü.
 - **İNÜFEST'26 Finalisti** *(2026)*  
   *VaxCore (NephroVax)* klinik karar destek sistemi ile final aşamasına seçilen ekibin kaptanlığı.
