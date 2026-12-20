@@ -21,7 +21,7 @@
 
 ---
 
-### 2 / Seçilmiş Projeler
+### 2 / Projeler
 
 | Proje | Rol & Kapsam | Özet | Teknolojiler |
 | :--- | :--- | :--- | :--- |
@@ -47,7 +47,7 @@
 
 ---
 
-### 4 / Deneyim, Liderlik & Başarılar
+### 4 / Deneyim
 
 - **İnönü Üniversitesi Siber Güvenlik Topluluğu — Ar-Ge Başkan Yardımcısı** *(2023 – 2026)*  
   Topluluk içi Ar-Ge çalışmalarının planlanması, teknik proje ekiplerinin koordinasyonu ve *CyberSecAcademy* (`Swift`, `Kotlin`) mobil proje yürütücülüğü.
